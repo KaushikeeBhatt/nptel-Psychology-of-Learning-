@@ -6,6 +6,7 @@ import { Quiz } from './components/Quiz';
 import { Results } from './components/Results';
 import { getQuestionsByWeeks } from './data/questions';
 import { Question } from './data/questions';
+import { Analytics } from '@vercel/analytics/react' 
 
 type Screen = 'home' | 'week-selector' | 'combined-selector' | 'quiz' | 'results';
 
@@ -79,6 +80,7 @@ function App() {
           onHome={handleBackToHome}
         />
       )}
+      <Analytics />
     </>
   );
 }
